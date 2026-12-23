@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-22T06:33:41.462576+00:00",
+  "timestamp": "2026-12-23T05:51:36.791251+00:00",
   "successful_assets": [
     "BTC",
     "ETH",
@@ -156,7 +156,6 @@
     "STBL",
     "0G",
     "HEMI",
-    "APEX",
     "2Z",
     "ZEC",
     "MON",
@@ -237,10 +236,11 @@
     "PROMPT",
     "DOOD",
     "LAUNCHCOIN",
-    "YZY"
+    "YZY",
+    "APEX"
   ],
-  "total_successful": 178,
-  "total_failed": 57,
+  "total_successful": 177,
+  "total_failed": 58,
   "operation_type": "daily_update",
   "donchian_periods": [
     5,
